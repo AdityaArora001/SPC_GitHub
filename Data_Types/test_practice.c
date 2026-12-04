@@ -1,0 +1,8 @@
+/*Cslculate the Simple interest earned by customer*/
+#include <stdio.h>
+int main(){
+    float p,r,t,si;
+    scanf("%f %f %f",&p,&r,&t);
+    si=(p*r*t)/100;
+    printf("%.2f",si);
+}
